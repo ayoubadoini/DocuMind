@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.DocuMind.Splash" parent="Base.Theme.DocuMind">
+        <item name="android:windowSplashScreenBackground">@color/burgundy</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_logo_inset</item>
+    </style>
+</resources>

@@ -1,0 +1,22 @@
+<resources>
+    <style name="Base.Theme.DocuMind" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/burgundy</item>
+        <item name="colorOnPrimary">@color/cream_light</item>
+        <item name="colorSecondary">@color/sage</item>
+        <item name="colorOnSecondary">@color/ink</item>
+        <item name="colorSurface">@color/cream_light</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:colorAccent">@color/burgundy</item>
+        <item name="android:statusBarColor">@color/cream</item>
+        <item name="android:navigationBarColor">@color/cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+
+    <style name="Theme.DocuMind" parent="Base.Theme.DocuMind" />
+    <style name="Theme.DocuMind.Splash" parent="Base.Theme.DocuMind">
+        <item name="android:windowBackground">@drawable/splash_window_background</item>
+    </style>
+</resources>

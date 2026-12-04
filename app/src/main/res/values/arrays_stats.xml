@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="stats_periods">
+        <item>@string/stats_period_7_days</item>
+        <item>@string/stats_period_30_days</item>
+        <item>@string/stats_period_12_months</item>
+        <item>@string/stats_period_custom</item>
+    </string-array>
+</resources>

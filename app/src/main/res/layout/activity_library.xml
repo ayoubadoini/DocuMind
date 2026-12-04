@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream"
+    android:orientation="vertical"
+    android:padding="@dimen/screen_padding">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/cream"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+    <com.google.android.material.card.MaterialCardView
+        style="@style/Widget.DocuMind.Card"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:layout_marginBottom="8dp">
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/library_header_image"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_library_header" />
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/scrim_burgundy_bottom"
+                android:importantForAccessibility="no" />
+            <TextView
+                style="@style/TextAppearance.DocuMind.Headline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|start"
+                android:padding="20dp"
+                android:text="@string/library"
+                android:textColor="@color/cream_light"
+                android:textSize="24sp" />
+        </FrameLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <EditText
+        android:id="@+id/searchInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/search"
+        android:inputType="text" />
+    <Spinner
+        android:id="@+id/categoryFilter"
+        android:layout_width="match_parent"
+        android:layout_height="48dp" />
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/exportCsvButton"
+        style="@style/Widget.DocuMind.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/export_csv" />
+    <RadioGroup
+        android:id="@+id/sortGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <RadioButton
+            android:id="@+id/sortDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sort_date" />
+        <RadioButton
+            android:id="@+id/sortTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sort_title" />
+        <RadioButton
+            android:id="@+id/sortFavorites"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sort_favorites" />
+    </RadioGroup>
+    <CheckBox
+        android:id="@+id/favoritesOnly"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/favorites_only" />
+    <LinearLayout
+        android:id="@+id/emptyState"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.DocuMind.Card"
+            android:layout_width="match_parent"
+            android:layout_height="200dp">
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/empty_library_image"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_empty_library" />
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/scrim_burgundy_bottom"
+                    android:importantForAccessibility="no" />
+                <com.airbnb.lottie.LottieAnimationView
+                    android:layout_width="180dp"
+                    android:layout_height="180dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    app:lottie_rawRes="@raw/lottie_empty"
+                    app:lottie_loop="true"
+                    app:lottie_autoPlay="false" />
+            </FrameLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView
+            android:id="@+id/emptyMessage"
+            style="@style/TextAppearance.DocuMind.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="16dp"
+            android:text="@string/empty_documents" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/emptyStateAction"
+            style="@style/Widget.DocuMind.PrimaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/scan_first_document" />
+        </LinearLayout>
+    <com.facebook.shimmer.ShimmerFrameLayout
+        android:id="@+id/libraryShimmer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        app:shimmer_auto_start="true"
+        app:shimmer_base_color="@color/sage_light"
+        app:shimmer_highlight_color="@color/cream_light"
+        app:shimmer_duration="1000">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+            <include layout="@layout/item_skeleton_document" />
+            <include layout="@layout/item_skeleton_document" />
+            <include layout="@layout/item_skeleton_document" />
+        </LinearLayout>
+    </com.facebook.shimmer.ShimmerFrameLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/libraryRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:visibility="gone" />
+    </LinearLayout>
+    <include
+        android:id="@+id/csvLoadingOverlay"
+        layout="@layout/view_loading_overlay"
+        android:visibility="gone" />
+</FrameLayout>

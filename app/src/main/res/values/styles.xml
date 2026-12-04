@@ -1,0 +1,35 @@
+<resources>
+    <style name="Widget.DocuMind.PrimaryButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary_button_background</item>
+        <item name="android:textColor">@color/primary_button_text</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="iconTint">@color/primary_button_icon</item>
+        <item name="rippleColor">@color/cream</item>
+    </style>
+
+    <style name="Widget.DocuMind.OutlinedButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/outline_button_stroke</item>
+        <item name="android:textColor">@color/outline_button_text</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <style name="Widget.DocuMind.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/cream_light</item>
+        <item name="strokeColor">@color/sage</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+    </style>
+
+    <style name="TextAppearance.DocuMind.Headline" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textColor">@color/burgundy</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.DocuMind.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/ink</item>
+    </style>
+</resources>

@@ -1,0 +1,31 @@
+<resources>
+    <string-array name="default_categories">
+        <item>@string/category_courses</item>
+        <item>@string/category_invoice</item>
+        <item>@string/category_administrative</item>
+        <item>@string/category_contract</item>
+        <item>@string/category_identity</item>
+        <item>@string/category_other</item>
+    </string-array>
+    <string-array name="category_keywords_en">
+        <item>lesson|course|chapter|student|lecture|exam</item>
+        <item>invoice|total|amount due|vat|tax|payment</item>
+        <item>administration|application|certificate|authority|registration</item>
+        <item>contract|agreement|party|clause|signature</item>
+        <item>identity|passport|national id|date of birth</item>
+    </string-array>
+    <string-array name="category_keywords_fr">
+        <item>cours|chapitre|étudiant|etudiante|leçon|examen</item>
+        <item>facture|total|montant|tva|paiement|référence</item>
+        <item>administratif|demande|attestation|certificat|inscription</item>
+        <item>contrat|convention|partie|clause|signature</item>
+        <item>identité|passeport|carte nationale|date de naissance</item>
+    </string-array>
+    <string-array name="category_keywords_ar">
+        <item>درس|دروس|فصل|طالب|محاضرة|امتحان</item>
+        <item>فاتورة|المجموع|المبلغ|ضريبة|الدفع</item>
+        <item>إداري|طلب|شهادة|تسجيل</item>
+        <item>عقد|اتفاقية|بند|توقيع</item>
+        <item>هوية|جواز|بطاقة وطنية|تاريخ الميلاد</item>
+    </string-array>
+</resources>

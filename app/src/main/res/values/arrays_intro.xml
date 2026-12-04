@@ -1,0 +1,14 @@
+<resources>
+    <string-array name="intro_titles">
+        <item>@string/welcome_title</item>
+        <item>@string/welcome_title_two</item>
+        <item>@string/welcome_title_three</item>
+        <item>@string/welcome_title_four</item>
+    </string-array>
+    <string-array name="intro_bodies">
+        <item>@string/welcome_body</item>
+        <item>@string/welcome_body_two</item>
+        <item>@string/welcome_body_three</item>
+        <item>@string/welcome_body_four</item>
+    </string-array>
+</resources>

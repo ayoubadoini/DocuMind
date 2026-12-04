@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/cream">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+        <TextView
+            android:id="@+id/offlineBanner"
+            style="@style/TextAppearance.DocuMind.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/sage_light"
+            android:padding="12dp"
+            android:text="@string/offline_backup_banner"
+            android:visibility="gone" />
+        <TextView
+            style="@style/TextAppearance.DocuMind.Headline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/settings" />
+        <TextView
+            style="@style/TextAppearance.DocuMind.Headline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/appearance" />
+        <TextView
+            style="@style/TextAppearance.DocuMind.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/theme_choice" />
+        <Spinner
+            android:id="@+id/themeModeSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+        <TextView
+            style="@style/TextAppearance.DocuMind.Headline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/account_status"
+            android:textSize="18sp" />
+        <TextView
+            android:id="@+id/settingsAccountStatus"
+            style="@style/TextAppearance.DocuMind.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="8dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/settingsSignInButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_sign_in" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/backupSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/backup_enabled" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/backupNowButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/backup_now" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/restoreBackupButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/restore_backup" />
+        <TextView
+            style="@style/TextAppearance.DocuMind.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/language" />
+        <Spinner
+            android:id="@+id/appLanguageSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+        <TextView
+            style="@style/TextAppearance.DocuMind.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/default_target" />
+        <Spinner
+            android:id="@+id/defaultTargetSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+        <TextView
+            style="@style/TextAppearance.DocuMind.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/default_sort" />
+        <RadioGroup
+            android:id="@+id/defaultSortGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RadioButton
+                android:id="@+id/defaultSortDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sort_date" />
+            <RadioButton
+                android:id="@+id/defaultSortTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sort_title" />
+        </RadioGroup>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/pinButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/manage_pin" />
+        <TextView
+            style="@style/TextAppearance.DocuMind.Headline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/security" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/biometricSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/biometric_unlock" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/secureScreenSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/secure_screen" />
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/remindersSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/reminders_enabled" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/manageRemindersButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/manage_reminders" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/settingsCodeButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/scan_code" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/deleteAllButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/delete_all" />
+    </LinearLayout>
+    </ScrollView>
+    <include
+        android:id="@+id/loadingOverlay"
+        layout="@layout/view_loading_overlay"
+        android:visibility="gone" />
+</FrameLayout>

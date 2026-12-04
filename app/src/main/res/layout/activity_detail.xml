@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/cream">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+        <TextView
+            android:id="@+id/detailTitle"
+            style="@style/TextAppearance.DocuMind.Headline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="24sp" />
+        <com.ayoubadoini.documind.ui.ZoomablePageView
+            android:id="@+id/pageImage"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginTop="12dp"
+            android:contentDescription="@string/page_image"
+            android:scaleType="fitCenter" />
+        <TextView
+            android:id="@+id/pageIndicator"
+            style="@style/TextAppearance.DocuMind.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center" />
+        <TextView
+            style="@style/TextAppearance.DocuMind.Headline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/document_text"
+            android:textSize="18sp" />
+        <TextView
+            android:id="@+id/detailText"
+            style="@style/TextAppearance.DocuMind.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp" />
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.DocuMind.Card"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp">
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/detail_info_image"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_detail_info" />
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/scrim_burgundy_bottom"
+                    android:importantForAccessibility="no" />
+                <TextView
+                    style="@style/TextAppearance.DocuMind.Headline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|start"
+                    android:padding="16dp"
+                    android:text="@string/extracted_info"
+                    android:textColor="@color/cream_light"
+                    android:textSize="18sp" />
+            </FrameLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <ListView
+            android:id="@+id/infoList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:divider="@color/sage_light"
+            android:dividerHeight="1dp"
+            android:nestedScrollingEnabled="false" />
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.DocuMind.Card"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="8dp">
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/detail_summary_image"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_detail_summary" />
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/scrim_burgundy_bottom"
+                    android:importantForAccessibility="no" />
+                <TextView
+                    style="@style/TextAppearance.DocuMind.Headline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|start"
+                    android:padding="16dp"
+                    android:text="@string/summary"
+                    android:textColor="@color/cream_light"
+                    android:textSize="18sp" />
+            </FrameLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView
+            style="@style/TextAppearance.DocuMind.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/extractive_note" />
+        <SeekBar
+            android:id="@+id/summaryLength"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="6"
+            android:progress="2"
+            android:progressTint="@color/burgundy"
+            android:thumbTint="@color/burgundy" />
+        <TextView
+            android:id="@+id/summaryText"
+            style="@style/TextAppearance.DocuMind.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp" />
+        <TextView
+            android:id="@+id/keywordsText"
+            style="@style/TextAppearance.DocuMind.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/saveSummaryButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/save_summary" />
+        <TextView
+            style="@style/TextAppearance.DocuMind.Headline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/translate"
+            android:textSize="18sp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Spinner
+                android:id="@+id/sourceLanguage"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1" />
+            <Spinner
+                android:id="@+id/targetLanguage"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/translationResult"
+            style="@style/TextAppearance.DocuMind.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/translateDocumentButton"
+            style="@style/Widget.DocuMind.PrimaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/translate" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/shareButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/share" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/exportButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/export_text" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/exportPdfButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/export_pdf" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/favoriteButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/favorite" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/changeCategoryButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/change_category" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/deleteDocumentButton"
+            style="@style/Widget.DocuMind.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/delete" />
+    </LinearLayout>
+    </ScrollView>
+    <include
+        android:id="@+id/loadingOverlay"
+        layout="@layout/view_loading_overlay"
+        android:visibility="gone" />
+</FrameLayout>

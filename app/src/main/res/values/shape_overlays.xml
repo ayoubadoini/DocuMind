@@ -1,0 +1,9 @@
+<resources>
+    <style name="ShapeAppearanceOverlayDocuMindLoginHero">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">0dp</item>
+        <item name="cornerSizeTopRight">0dp</item>
+        <item name="cornerSizeBottomLeft">24dp</item>
+        <item name="cornerSizeBottomRight">24dp</item>
+    </style>
+</resources>
