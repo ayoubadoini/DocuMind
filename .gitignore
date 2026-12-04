@@ -1,0 +1,51 @@
+# Android Studio / IntelliJ
+*.iml
+/.idea/
+
+# Gradle and local machine configuration
+.gradle/
+/local.properties
+
+# Build outputs and generated files
+/build/
+**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+bin/
+gen/
+out/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Obfuscation and lint outputs
+proguard/
+**/mapping.txt
+**/seeds.txt
+**/usage.txt
+**/configuration.txt
+lint-results*
+**/lint-results*
+**/reports/
+.lint/
+
+# Logs, dumps and local signing material
+*.log
+*.hprof
+*.jks
+*.keystore
+keystore.properties
+**/keystore.properties
+
+# Firebase configuration contains project-specific values
+google-services.json
+**/google-services.json
+
+# Secrets and private test documents
+.env
+.env.*
+/private_test_docs/
+**/private_test_docs/
+.DS_Store
