@@ -15,6 +15,19 @@ DocuMind is a Java and XML Android application. It scans or imports pages, runs 
 
 The app also includes PDF and CSV export, SQLite-backed statistics, local date reminders, optional PIN and biometric app locking, English/French/Arabic UI resources with RTL support, and light/dark/system appearance settings. Google sign-in and text-only Firestore backup are optional. Local mode and each Google account use separate on-device databases.
 
+## Download
+
+Download **DocuMind 1.0.0** from the [latest GitHub Release](https://github.com/ayoubadoini/DocuMind/releases/latest/download/DocuMind-v1.0.0.apk).
+
+- APK: `DocuMind-v1.0.0.apk`
+- SHA-256: `60307FE54C1FA9DE691C2E55B235D6A6F5D5DA3C035B55F81F2356FCD54787F3`
+- Minimum Android version: Android 7.0 (API 24)
+- Requirements: Google Play services; internet access is needed to download ML Kit models on first use.
+
+To install, download the APK on your Android phone, allow **Install unknown apps** for the browser or file manager that opened it (Android 8+), then open the APK and confirm installation. Android may show a Play Protect warning because this APK is distributed outside Google Play.
+
+See [`docs/INSTALL.md`](docs/INSTALL.md) for installation instructions in English and French. The APK is signed with the DocuMind release certificate; verify the checksum before installation.
+
 ## Screenshots
 
 Screenshots are intentionally not fabricated. Capture the running app with non-sensitive sample data and add the files under [`docs/screenshots/`](docs/screenshots/README.md).
